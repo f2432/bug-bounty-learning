@@ -74,6 +74,11 @@ Do not commit:
 
 Real bug bounty investigations should be kept outside this public repository until disclosure is permitted.
 
+## Public CVE case studies
+
+- [CVE-2025-32463 — sudo local privilege escalation](writeups/cve-2025-32463/README.md): TPAS laboratory observation and defensive analysis.
+- [CVE-2024-22189 — quic-go memory exhaustion](writeups/cve-2024-22189/README.md): Network Security laboratory observation and resource monitoring.
+
 ## Roadmap
 
 See [docs/roadmap.md](docs/roadmap.md).
