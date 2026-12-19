@@ -76,6 +76,7 @@ Real bug bounty investigations should be kept outside this public repository unt
 
 ## Public CVE case studies
 
+- [CVE-2014-6287 — Rejetto HFS remote code execution](writeups/cve-2014-6287/README.md): Security Operations laboratory observation, forensic readiness, evidence acquisition and integrity verification.
 - [CVE-2025-32463 — sudo local privilege escalation](writeups/cve-2025-32463/README.md): TPAS laboratory observation and defensive analysis.
 - [CVE-2024-22189 — quic-go memory exhaustion](writeups/cve-2024-22189/README.md): Network Security laboratory observation and resource monitoring.
 
